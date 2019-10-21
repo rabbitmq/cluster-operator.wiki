@@ -3,6 +3,6 @@
 
 **Pod Security Policies**
 * Example manifests
-  * [operator psp](operator-psp.yaml)
-  * [broker psp](broker-psp.yaml)
-  * [rabbitmq instance psp](rabbitmq-instance-psp.yaml)
+  * [operator psp](operator-psp)
+  * [broker psp](broker-psp)
+  * [rabbitmq instance psp](rabbitmq-instance-psp)
