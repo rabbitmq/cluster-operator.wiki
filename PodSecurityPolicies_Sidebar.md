@@ -1,3 +1,3 @@
-* Pod Security Policies
-  * Example manifests
-    * [operator psp](operator-psp.yaml)
+## Pod Security Policies
+* Example manifests
+  * [operator psp](operator-psp.yaml)
