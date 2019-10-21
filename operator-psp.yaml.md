@@ -1,4 +1,3 @@
-operator-psp.yaml
 ```
 apiVersion: extensions/v1beta1
 kind: PodSecurityPolicy
